@@ -83,6 +83,8 @@ Conway/
 
 目前的 Windows 建置使用 MSYS2 UCRT64、GCC 與 raylib。主程式位於 [`life_game.cpp`](life_game.cpp)。選單、遊戲畫面、彩蛋與地圖邏輯分別位於 `menu.cpp`、`game.cpp`、`egg.cpp`、`life_map.cpp`，共用設定位於 `config.h`。
 
+單族群的初始化圖案位於 `single_patterns/`，雙族群的圖案位於 `double_patterns/`。程式會從目前的工作目錄讀取這些資料夾，請從專案根目錄執行。
+
 ### 安裝依賴
 
 安裝 [MSYS2](https://www.msys2.org/) 後，開啟 **MSYS2 UCRT64** 終端機，更新套件：
