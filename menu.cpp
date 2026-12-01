@@ -17,7 +17,25 @@ int menuPage2(Page &page){
         ClearBackground(BLACK);
         DrawText("Conway's life game" , 325 , 100 , 60 , WHITE);
         DrawText("Double mode",x,y-2*d, 50 , WHITE);
-        if(IsKeyPressed(KEY_LEFT)){page = Page::Menu_1;return 101;}
+        DrawText("1.dual_Block" , x , y+0*d  , size , WHITE);
+        DrawText("2.mixed_Blinker" , x , y+1*d  , size , WHITE);
+        DrawText("3.dual_Glider" , x , y+2*d  , size , WHITE);
+        DrawText("4.Random" , x , y+3*d  , size , WHITE);
+        DrawText("5.Void" , x , y+4*d  , size , WHITE);
+        DrawText("Quit" , x , y+5*d  , size , WHITE);
+
+        /*===============操作===============*/
+        DrawText("->", button_x , button_y,size , BLUE); //繪製箭頭(選擇用)
+        if(IsKeyPressed(KEY_UP) && button_y>y)button_y-=d; //上移動
+        else if(IsKeyPressed(KEY_UP))button_y = y+5*d;
+
+        if(IsKeyPressed(KEY_DOWN) && button_y<y+5*d)button_y+=d; //下移動
+        else if(IsKeyPressed(KEY_DOWN))button_y = y;
+
+        if(IsKeyPressed(KEY_LEFT)){page = Page::Menu_1;EndDrawing() ;return 101;} //切回single mode
+
+        if(IsKeyPressed(KEY_SPACE)){EndDrawing(); return((button_y-y)/size+1);} //選擇模式
+
         EndDrawing();
     }
     return 100; //結束
@@ -37,7 +55,7 @@ int menuPage1(Page &page , int mapp[][map_width]){ //待完成
     while(!WindowShouldClose()){
         BeginDrawing();
         ClearBackground(BLACK);
-           
+        DrawText("Conway's life game" , 325 , 100 , 60 , WHITE);
         DrawText("Single Mode" , x , y-2*d , 50 , WHITE);
         DrawText("1.Block" , x , y+0*d  , size , WHITE);
         DrawText("2.Beehive" , x , y+1*d  , size , WHITE);

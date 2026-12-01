@@ -39,7 +39,8 @@ int main()
             case Page::Menu_2 :{
                 mode = menuPage2(page);
                 if(mode == 101){break;}
-                if(mode == 100){CloseWindow(); return 0;}
+                if(mode == 100 || mode == 6){CloseWindow(); return 0;}
+                initMode(mapp,mapp2 , mode);
                 page = Page::Game_1;
                 doubleMode = 1;
                 break;

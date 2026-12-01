@@ -8,18 +8,18 @@ using namespace std;
 /*======================初始化地圖======================*/
 void initMode(int mapp[][map_width],int mapp2[][map_width] , int mode_ID){ //兩族群所使用之init
     const vector<string>mode_file = {
-        "double_patterns/dual_block.txt",
-        "double_patterns/dual_glider.txt",
-        "double_patterns/mixed_blinker.txt",
-        "double_patterns/random.txt",
-        "double_patterns/void.txt"
+        "dual_block.txt",
+        "mixed_blinker.txt",
+        "dual_glider.txt",
+        "random.txt",
+        "void.txt"
     };
 
     for(int i=0; i<map_height; i++){
         for(int j=0; j<map_width; j++){mapp[i][j]=0;mapp2[i][j]=0;}
     }
     if(mode_ID >0 && mode_ID <= mode_file.size()){
-        ifstream file(mode_file[mode_ID-1]);
+        ifstream file("double_patterns/" + mode_file[mode_ID-1]);
         if(!file.is_open()){return;}
         string line;
         vector<string> template_map;
