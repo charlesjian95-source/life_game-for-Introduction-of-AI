@@ -44,21 +44,6 @@ void initMode(int mapp[][map_width] , int mode_ID){
         "gosper_glider_gun.txt",
         "void.txt"
     };
-    //int mode_ID;
-    /*
-    cout << "input put mode you want";
-    cout <<"=====Still Life靜態模式=====\n";
-    cout << "1.Block\n" << "2.Beehive\n";
-    cout <<"=====Oscillator週期震盪模式=====\n";
-    cout<< "3.Blinker\n" << "4.Toad\n" << "5.Beacon\n"<< "6.Pulse\n"; 
-    cout<<"=====Spaceship滑翔機=====\n";
-    cout<< "7.Glider\n" << "8.LWSS\n"; 
-    cout <<"=====Methuselah長壽模式=====\n";;
-    cout<< "9.R-pentomino\n" << "10.Acorn\n";
-    cout <<"=====Gun產生器=====\n";
-    cout << "11.Gosper Glider Gun\n";
-    cout << ":";
-    cin >> mode_ID;*/
     for(int i=0; i<map_height; i++){
         for(int j=0; j<map_width; j++){mapp[i][j]=0;}
     }
@@ -175,7 +160,7 @@ void nextGen(int mapp[][map_width],int mapp2[][map_width])
         }
     }
 }
-/*======================輸出地圖======================*/
+/*======================輸出地圖(已停止使用)======================*/
 void showMap(int mapp[][map_width])
 {
     cout << "┌";

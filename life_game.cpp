@@ -19,6 +19,7 @@ int main()
     int user_x = 40 , user_y = 40;
     int mode = 0;
     bool doubleMode = 0;
+    int placeColor = 0;
 
     Page page = Page::Menu_1;//初始化頁面
     SetTargetFPS(20);//設定frame數 太大的話會迭代太快
@@ -49,7 +50,7 @@ int main()
                 user_x = 40;
                 user_y = 40;
                 time_stop = 1;
-                gamePage1(mapp,mapp2,user_x,user_y,time_stop , doubleMode);
+                gamePage1(mapp,mapp2,user_x,user_y,time_stop , doubleMode , placeColor);
                 page = Page::Menu_1;
                 break;
             }
