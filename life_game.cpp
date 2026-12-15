@@ -50,7 +50,7 @@ int main()
                 user_x = 40;
                 user_y = 40;
                 time_stop = 1;
-                gamePage1(mapp,mapp2,user_x,user_y,time_stop , doubleMode , placeColor);
+                gamePage1(mapp,mapp2,user_x,user_y,time_stop , doubleMode , placeColor , mode);
                 page = Page::Menu_1;
                 break;
             }
